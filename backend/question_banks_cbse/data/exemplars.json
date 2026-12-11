@@ -1,0 +1,570 @@
+{
+  "_about": "Short style examples, one per subject and format, written in the manner of the CBSE 2026-27 Class XII Sample Question Papers. They are original questions, not copies from the papers. One example per requested format goes into each prompt, so keep them short: every extra word is paid for on every call. Edit or replace them freely; the keys are the subject profile keys in formats.py and the format codes. A format missing for a subject falls back to 'general'.",
+  "physics": {
+    "MCQ": {
+      "type": "MCQ",
+      "question": "Two identical 10 Ω resistors are joined first in series and then in parallel across the same 6 V battery. The ratio of the power drawn in series to that drawn in parallel is",
+      "options": ["1 : 4", "4 : 1", "1 : 2", "2 : 1"],
+      "answer": "A",
+      "explanation": "P = V²/R. The series resistance is 20 Ω and the parallel resistance 5 Ω, so the ratio is 5 : 20.",
+      "bloom": "applying"
+    },
+    "AR": {
+      "type": "AR",
+      "question": "Assertion (A): A charged particle moving parallel to a uniform magnetic field experiences no magnetic force.\nReason (R): The magnetic force on a moving charge is proportional to sin θ, where θ is the angle between velocity and field.",
+      "answer": "A",
+      "explanation": "F = qvB sin θ is zero at θ = 0°, so R explains A.",
+      "bloom": "understanding"
+    },
+    "SA_2": {
+      "type": "SA_2",
+      "question": "A convex lens of focal length 20 cm is placed in contact with a concave lens of focal length 30 cm. Find the power of the combination.",
+      "answer": "1/f = 1/20 − 1/30 = 1/60 cm⁻¹, so f = +60 cm. P = 100/f = +1.67 D.",
+      "marking_points": [
+        {"point": "Uses 1/f = 1/f₁ + 1/f₂ with the correct signs", "marks": 1},
+        {"point": "f = +60 cm and P = +1.67 D", "marks": 1}
+      ],
+      "bloom": "applying"
+    },
+    "SA_3": {
+      "type": "SA_3",
+      "question": "An electron and a proton have the same kinetic energy. Which of them has the shorter de Broglie wavelength? Justify your answer.",
+      "answer": "λ = h/√(2mK). For equal K, λ ∝ 1/√m. The proton is heavier, so it has the shorter wavelength.",
+      "marking_points": [
+        {"point": "λ = h/√(2mK)", "marks": 1},
+        {"point": "λ ∝ 1/√m for equal K", "marks": 1},
+        {"point": "Proton has the shorter wavelength", "marks": 1}
+      ],
+      "bloom": "analyzing"
+    },
+    "LA_5": {
+      "type": "LA_5",
+      "question": "Using Gauss's law, derive the electric field due to an infinitely long, uniformly charged straight wire. State how the field varies with distance from the wire.",
+      "answer": "Take a coaxial cylinder of radius r and length l as the Gaussian surface. The field is radial, so flux passes only through the curved surface: Φ = E(2πrl). The charge enclosed is λl. Gauss's law gives E(2πrl) = λl/ε₀, so E = λ/(2πε₀r). The field varies as 1/r.",
+      "marking_points": [
+        {"point": "Chooses a coaxial cylindrical surface", "marks": 1},
+        {"point": "Flux through the curved surface only", "marks": 1},
+        {"point": "Applies Gauss's law with enclosed charge λl", "marks": 1},
+        {"point": "E = λ/(2πε₀r)", "marks": 1},
+        {"point": "E varies as 1/r", "marks": 1}
+      ],
+      "bloom": "applying"
+    },
+    "CASE": {
+      "type": "CASE",
+      "question": "Optical fibres carry internet data as pulses of light. Each fibre has a glass core surrounded by cladding of lower refractive index. Light entering the core at a suitable angle strikes the boundary beyond the critical angle and stays trapped, so it travels long distances with little loss. The same idea lets a hospital endoscope show the inside of the body without major surgery.",
+      "answer": "",
+      "parts": [
+        {"text": "Light stays inside the core because of", "marks": 1, "options": ["refraction", "total internal reflection", "diffraction", "polarisation"], "answer": "B"},
+        {"text": "Compared with the core, the cladding has a refractive index that is", "marks": 1, "options": ["lower", "equal", "higher", "zero"], "answer": "A"},
+        {"text": "If the critical angle at the boundary is 60°, light stays in the core only when its angle of incidence is", "marks": 1, "options": ["less than 60°", "exactly 60°", "greater than 60°", "exactly 30°"], "answer": "C"},
+        {"text": "Why is signal loss low in a good optical fibre?", "marks": 1, "answer": "Almost all the light is reflected back into the core at every reflection."}
+      ],
+      "bloom": "applying"
+    }
+  },
+  "chemistry": {
+    "MCQ": {
+      "type": "MCQ",
+      "question": "Which of the following 0.1 M aqueous solutions has the highest boiling point at 1 atm?",
+      "options": ["Glucose", "NaCl", "CaCl₂", "Al₂(SO₄)₃"],
+      "answer": "D",
+      "explanation": "Boiling point elevation depends on the number of particles, and Al₂(SO₄)₃ gives five ions per formula unit.",
+      "bloom": "understanding"
+    },
+    "AR": {
+      "type": "AR",
+      "question": "Assertion (A): Phenol is more acidic than ethanol.\nReason (R): The phenoxide ion is stabilised by resonance, whereas the ethoxide ion is not.",
+      "answer": "A",
+      "explanation": "Resonance stabilises the conjugate base of phenol, which raises its acidity.",
+      "bloom": "understanding"
+    },
+    "SA_2": {
+      "type": "SA_2",
+      "question": "The concentration of a reactant in a first-order reaction falls to 25% of its initial value in 40 minutes. Find the half-life of the reaction.",
+      "answer": "Falling from 100% to 25% takes two half-lives. So 2t½ = 40 min and t½ = 20 min.",
+      "marking_points": [
+        {"point": "Recognises two half-lives have passed", "marks": 1},
+        {"point": "t½ = 20 min", "marks": 1}
+      ],
+      "bloom": "applying"
+    },
+    "SA_3": {
+      "type": "SA_3",
+      "question": "Explain why Cu²⁺ salts are coloured whereas Zn²⁺ salts are white.",
+      "answer": "Cu²⁺ is 3d⁹ and has an unpaired electron. It absorbs visible light for a d-d transition, and the transmitted light appears coloured. Zn²⁺ is 3d¹⁰ with a filled d subshell, so no d-d transition is possible and its salts are white.",
+      "marking_points": [
+        {"point": "Cu²⁺ is 3d⁹ with an unpaired electron", "marks": 1},
+        {"point": "d-d transition absorbs visible light", "marks": 1},
+        {"point": "Zn²⁺ is 3d¹⁰, so no d-d transition occurs", "marks": 1}
+      ],
+      "bloom": "understanding"
+    },
+    "LA_5": {
+      "type": "LA_5",
+      "question": "(a) State Kohlrausch's law of independent migration of ions. (b) Given Λ° values of NaCl = 126.4, HCl = 425.9 and CH₃COONa = 91.0 S cm² mol⁻¹, calculate Λ° of CH₃COOH. (c) Why does the molar conductivity of a weak electrolyte rise steeply on dilution?",
+      "answer": "(a) At infinite dilution, the limiting molar conductivity of an electrolyte is the sum of the contributions of its ions. (b) Λ°(CH₃COOH) = 91.0 + 425.9 − 126.4 = 390.5 S cm² mol⁻¹. (c) Dilution greatly increases the degree of dissociation, so many more ions carry current.",
+      "marking_points": [
+        {"point": "Correct statement of the law", "marks": 1},
+        {"point": "Correct expression combining the three values", "marks": 1},
+        {"point": "390.5 S cm² mol⁻¹", "marks": 1},
+        {"point": "Degree of dissociation increases on dilution", "marks": 2}
+      ],
+      "bloom": "applying"
+    },
+    "CASE": {
+      "type": "CASE",
+      "question": "A student sets up the cell Zn(s) | Zn²⁺(aq, 1 M) || Cu²⁺(aq, 1 M) | Cu(s) and measures E°cell = 1.10 V. A salt bridge connects the two half-cells. The zinc electrode slowly loses mass while copper deposits on the other electrode.",
+      "answer": "",
+      "parts": [
+        {"text": "Identify the anode of this cell.", "marks": 1, "answer": "The zinc electrode."},
+        {"text": "State the direction of electron flow in the external circuit.", "marks": 1, "answer": "From the zinc electrode to the copper electrode."},
+        {"text": "Calculate ΔG° for the cell reaction. (F = 96500 C mol⁻¹)", "marks": 2, "answer": "ΔG° = −nFE° = −2 × 96500 × 1.10 = −212300 J mol⁻¹ = −212.3 kJ mol⁻¹."}
+      ],
+      "bloom": "applying"
+    }
+  },
+  "maths": {
+    "MCQ": {
+      "type": "MCQ",
+      "question": "If A is a square matrix of order 3 and |A| = 4, then |adj A| is",
+      "options": ["4", "8", "16", "64"],
+      "answer": "C",
+      "explanation": "|adj A| = |A|ⁿ⁻¹ = 4² = 16.",
+      "bloom": "applying"
+    },
+    "AR": {
+      "type": "AR",
+      "question": "Assertion (A): The function f(x) = |x| is continuous at x = 0.\nReason (R): Every continuous function is differentiable.",
+      "answer": "C",
+      "explanation": "|x| is continuous at 0 but not differentiable there, which also disproves R.",
+      "bloom": "analyzing"
+    },
+    "SA_2": {
+      "type": "SA_2",
+      "question": "Evaluate ∫ x eˣ dx.",
+      "answer": "By parts with u = x and dv = eˣ dx: ∫ x eˣ dx = x eˣ − ∫ eˣ dx = x eˣ − eˣ + C.",
+      "marking_points": [
+        {"point": "Applies integration by parts", "marks": 1},
+        {"point": "x eˣ − eˣ + C", "marks": 1}
+      ],
+      "bloom": "applying"
+    },
+    "SA_3": {
+      "type": "SA_3",
+      "question": "Find the intervals in which f(x) = x³ − 3x² + 5 is increasing and in which it is decreasing.",
+      "answer": "f′(x) = 3x² − 6x = 3x(x − 2), so f′(x) = 0 at x = 0 and x = 2. f′ > 0 on (−∞, 0) and (2, ∞), where f increases. f′ < 0 on (0, 2), where f decreases.",
+      "marking_points": [
+        {"point": "f′(x) = 3x(x − 2)", "marks": 1},
+        {"point": "Critical points x = 0 and x = 2", "marks": 1},
+        {"point": "Correct intervals", "marks": 1}
+      ],
+      "bloom": "applying"
+    },
+    "LA_5": {
+      "type": "LA_5",
+      "question": "Solve by the matrix method: x + y + z = 6, x − y + z = 2, 2x + y − z = 1.",
+      "answer": "AX = B with A = [[1, 1, 1], [1, −1, 1], [2, 1, −1]]. |A| = 6 ≠ 0, so A⁻¹ exists and the solution is unique. Finding adj A and computing X = A⁻¹B gives x = 1, y = 2, z = 3.",
+      "marking_points": [
+        {"point": "|A| = 6, so a unique solution exists", "marks": 1},
+        {"point": "Correct adj A", "marks": 2},
+        {"point": "X = A⁻¹B and x = 1, y = 2, z = 3", "marks": 2}
+      ],
+      "bloom": "applying"
+    },
+    "CASE": {
+      "type": "CASE",
+      "question": "A farmer wants to fence a rectangular field of area 800 m² beside a straight river. No fence is needed along the river. Let x metres be the width of the field perpendicular to the river.",
+      "answer": "",
+      "parts": [
+        {"text": "Express the length of fencing L as a function of x.", "marks": 1, "answer": "L(x) = 2x + 800/x."},
+        {"text": "Find L′(x).", "marks": 1, "answer": "L′(x) = 2 − 800/x²."},
+        {"text": "Find the dimensions that use the least fencing, and the fencing needed.", "marks": 2, "answer": "L′(x) = 0 gives x = 20, and L″(x) > 0 confirms a minimum. The field is 20 m by 40 m, needing 80 m of fencing."}
+      ],
+      "bloom": "applying"
+    }
+  },
+  "biology": {
+    "MCQ": {
+      "type": "MCQ",
+      "question": "A plant breeder removes the anthers from buds of a bisexual flower and covers them with butter-paper bags. What is the main purpose of this?",
+      "options": [
+        "To stop unwanted pollen reaching the stigma",
+        "To increase pollen grain production",
+        "To encourage self-pollination",
+        "To speed up embryo sac formation"
+      ],
+      "answer": "A",
+      "explanation": "Emasculation and bagging ensure that only the pollen chosen by the breeder reaches the stigma.",
+      "bloom": "understanding"
+    },
+    "AR": {
+      "type": "AR",
+      "question": "Assertion (A): A person bitten by a snake is injected with preformed antibodies.\nReason (R): Passive immunisation gives an immediate immune response.",
+      "answer": "A",
+      "explanation": "Snake venom acts fast, so ready-made antibodies are needed, which R correctly explains.",
+      "bloom": "understanding"
+    },
+    "SA_2": {
+      "type": "SA_2",
+      "question": "A couple, both carriers of the sickle-cell trait, are expecting a child. What is the probability that the child will be affected? Name the pattern of inheritance.",
+      "answer": "HbᴬHbˢ × HbᴬHbˢ gives one affected child in four, a probability of 25%. The trait is autosomal recessive.",
+      "marking_points": [
+        {"point": "Probability is 1/4 (25%)", "marks": 1},
+        {"point": "Autosomal recessive", "marks": 1}
+      ],
+      "bloom": "applying"
+    },
+    "SA_3": {
+      "type": "SA_3",
+      "question": "Explain how Bt cotton kills a bollworm that feeds on it, while the toxin does not harm the bacterium that produces it.",
+      "answer": "Bacillus thuringiensis makes the toxin as an inactive crystalline protoxin, so the bacterium is unharmed. The insect's alkaline gut converts it to the active form. The active toxin binds midgut cells and forms pores, causing swelling, lysis and death.",
+      "marking_points": [
+        {"point": "Toxin is stored as an inactive protoxin", "marks": 1},
+        {"point": "Alkaline gut pH activates it", "marks": 1},
+        {"point": "Pores form in midgut cells, causing lysis and death", "marks": 1}
+      ],
+      "bloom": "understanding"
+    },
+    "LA_5": {
+      "type": "LA_5",
+      "question": "Describe how the lac operon of E. coli is regulated when lactose is absent and when it is present.",
+      "answer": "When lactose is absent, the repressor made by gene i binds the operator and blocks RNA polymerase, so genes z, y and a are not transcribed. When lactose is present, it acts as the inducer and inactivates the repressor. RNA polymerase then transcribes the structural genes, producing β-galactosidase, permease and transacetylase. This is negative regulation.",
+      "marking_points": [
+        {"point": "Repressor binds the operator when lactose is absent", "marks": 1},
+        {"point": "RNA polymerase is blocked, so no transcription", "marks": 1},
+        {"point": "Lactose acts as inducer and inactivates the repressor", "marks": 1},
+        {"point": "Structural genes are transcribed; enzymes named", "marks": 1},
+        {"point": "Identifies this as negative regulation", "marks": 1}
+      ],
+      "bloom": "understanding"
+    },
+    "CASE": {
+      "type": "CASE",
+      "question": "A small town began releasing untreated sewage into a nearby lake. Within months the water turned green and fish started dying. Tests showed that biochemical oxygen demand had risen sharply and dissolved oxygen had fallen. After a treatment plant was built, oxygen levels slowly recovered.",
+      "answer": "",
+      "parts": [
+        {"text": "What does a high BOD indicate about the water?", "marks": 1, "answer": "It holds a large amount of organic matter being decomposed by microbes."},
+        {"text": "Name the phenomenon that turned the water green.", "marks": 1, "answer": "Algal bloom, caused by nutrient enrichment."},
+        {"text": "Explain why the fish died.", "marks": 2, "answer": "Microbes decomposing the sewage and dead algae use up dissolved oxygen, so it falls too low for the fish to respire."}
+      ],
+      "bloom": "analyzing"
+    }
+  },
+  "economics": {
+    "MCQ": {
+      "type": "MCQ",
+      "question": "If the marginal propensity to consume in an economy is 0.8, the value of the investment multiplier is ______. (Choose the correct option)",
+      "options": ["1.25", "4", "5", "8"],
+      "answer": "C",
+      "explanation": "Multiplier = 1/(1 − MPC) = 1/0.2 = 5.",
+      "bloom": "applying"
+    },
+    "AR": {
+      "type": "AR",
+      "question": "Assertion (A): An increase in the repo rate tends to reduce credit in the economy.\nReason (R): A higher repo rate raises the cost at which commercial banks borrow from the central bank.",
+      "answer": "A",
+      "explanation": "Costlier borrowing pushes banks to lend less and charge more, so R explains A.",
+      "bloom": "understanding"
+    },
+    "SA_3": {
+      "type": "SA_3",
+      "question": "Distinguish between revenue expenditure and capital expenditure of the government, with one example of each.",
+      "answer": "Revenue expenditure neither creates assets nor reduces liabilities, for example salaries of government employees. Capital expenditure creates an asset or reduces a liability, for example the construction of highways. The first meets running costs, while the second builds productive capacity.",
+      "marking_points": [
+        {"point": "Revenue expenditure explained with an example", "marks": 1.5},
+        {"point": "Capital expenditure explained with an example", "marks": 1.5}
+      ],
+      "bloom": "understanding"
+    },
+    "SA_4": {
+      "type": "SA_4",
+      "question": "Ex-ante aggregate demand exceeds ex-ante aggregate supply in an economy. Explain how equilibrium is restored.",
+      "answer": "Buyers plan to purchase more than firms plan to produce, so inventories fall below the desired level. Firms respond by raising output and employment if resources are idle. As income rises, supply moves up towards demand. The process continues until planned demand and planned supply are equal.",
+      "marking_points": [
+        {"point": "Inventories fall below the desired level", "marks": 1},
+        {"point": "Firms raise output and employment", "marks": 1},
+        {"point": "Income and supply rise", "marks": 1},
+        {"point": "Planned demand equals planned supply at equilibrium", "marks": 1}
+      ],
+      "bloom": "analyzing"
+    },
+    "LA_6": {
+      "type": "LA_6",
+      "question": "Discuss any three reasons why the Government of India introduced economic reforms in 1991.",
+      "answer": "A persistent fiscal deficit had forced heavy borrowing, and rising interest payments left less for development. Foreign exchange reserves had fallen so low that they could pay for only about two weeks of imports, creating a balance of payments crisis. Inflation had risen sharply, hurting ordinary households, and many public sector units were making losses. Together these pushed the government to adopt liberalisation, privatisation and globalisation.",
+      "marking_points": [
+        {"point": "Fiscal deficit and rising debt burden", "marks": 2},
+        {"point": "Balance of payments crisis and low reserves", "marks": 2},
+        {"point": "High inflation or weak public sector performance", "marks": 2}
+      ],
+      "bloom": "understanding"
+    }
+  },
+  "history": {
+    "MCQ": {
+      "type": "MCQ",
+      "question": "Read the statements about Ashokan inscriptions.\nI. Most of them were written in Prakrit.\nII. Most of them used the Brahmi script.\nIdentify the correct option.",
+      "options": ["Only I is correct", "Only II is correct", "Both I and II are correct", "Neither I nor II is correct"],
+      "answer": "C",
+      "explanation": "Most inscriptions were in Prakrit and in Brahmi; the north-west is the main exception.",
+      "bloom": "remembering"
+    },
+    "SA_3": {
+      "type": "SA_3",
+      "question": "Explain any three features of the Mughal mansabdari system.",
+      "answer": "Every office-holder held a numerical rank, or mansab, with two parts: zat fixed position and salary, while sawar set the number of horsemen to be maintained. Mansabdars were appointed, promoted and transferred by the emperor. They were paid through revenue assignments called jagirs, which tied the nobility directly to imperial service.",
+      "marking_points": [
+        {"point": "Zat and sawar ranks", "marks": 1},
+        {"point": "Appointment and transfer by the emperor", "marks": 1},
+        {"point": "Payment through jagirs", "marks": 1}
+      ],
+      "bloom": "understanding"
+    },
+    "LA_8": {
+      "type": "LA_8",
+      "question": "Examine how Mahatma Gandhi transformed the national movement into a mass movement.",
+      "answer": "Gandhi first won trust through local struggles at Champaran, Kheda and Ahmedabad, showing that ordinary grievances could be fought non-violently. The Non-Cooperation movement then joined with the Khilafat cause and drew in peasants, workers and students in large numbers. He spoke in simple language, wore khadi and lived modestly, so villagers saw him as one of them. Congress branches spread across India, and the Salt March turned an everyday necessity into a national symbol that drew in women in large numbers. [A real answer continues in this way until it reaches the stated word range.]",
+      "marking_points": [
+        {"point": "Early local struggles built trust", "marks": 2},
+        {"point": "Non-Cooperation and Khilafat widened participation", "marks": 2},
+        {"point": "Simple language, khadi and personal connection", "marks": 2},
+        {"point": "Spread of Congress and the Salt March", "marks": 2}
+      ],
+      "bloom": "evaluating"
+    },
+    "CASE": {
+      "type": "CASE",
+      "question": "Read the following source carefully and answer the questions that follow.\nAkbar's revenue officials classified land by how regularly it was cultivated. Polaj land was farmed every year and never left fallow. Parauti was rested for a while to regain its strength. Chachar lay fallow for three or four years, and banjar for five years or more. Each class was assessed differently, so that revenue reflected what the land could yield.",
+      "answer": "",
+      "parts": [
+        {"text": "What was polaj land?", "marks": 1, "answer": "Land cultivated every year and never left fallow."},
+        {"text": "Which class of land lay fallow for the longest period?", "marks": 1, "answer": "Banjar."},
+        {"text": "Analyse why the state assessed different classes of land differently.", "marks": 2, "answer": "Yields varied with how often land was cultivated. Linking revenue to capacity kept the burden realistic and encouraged cultivation, which secured steady income for the state."}
+      ],
+      "bloom": "analyzing"
+    }
+  },
+  "geography": {
+    "MCQ": {
+      "type": "MCQ",
+      "question": "Which one of the following best explains the high population density of the Ganga plains?",
+      "options": [
+        "Rich mineral deposits and a cool climate",
+        "Fertile alluvial soil and an assured water supply",
+        "Dense forests and heavy snowfall",
+        "Rugged relief and shallow soil"
+      ],
+      "answer": "B",
+      "explanation": "Fertile soil and water support intensive farming, which sustains a large population.",
+      "bloom": "understanding"
+    },
+    "SA_3": {
+      "type": "SA_3",
+      "question": "Explain any three factors that favour the concentration of iron and steel plants on the Chota Nagpur plateau.",
+      "answer": "Iron ore and coking coal occur close together in this region, which lowers the cost of moving heavy raw materials. Rail links carry raw materials in and finished steel out to distant markets. Abundant labour from the surrounding areas keeps costs low and supports steady production through the year.",
+      "marking_points": [
+        {"point": "Raw materials close together", "marks": 1},
+        {"point": "Good rail connectivity", "marks": 1},
+        {"point": "Availability of labour", "marks": 1}
+      ],
+      "bloom": "understanding"
+    },
+    "LA_5": {
+      "type": "LA_5",
+      "question": "Examine how rainwater harvesting can help reduce water scarcity in India.",
+      "answer": "Rainwater harvesting stores runoff in tanks or directs it underground, which recharges falling water tables. Stored water meets household and farm needs in the dry season, reducing dependence on distant rivers. Recharge also dilutes contaminants such as fluoride in groundwater. In cities, capturing runoff from rooftops reduces flooding and waste. Because it needs little equipment, communities can manage it locally, which spreads the benefit to villages and small towns.",
+      "marking_points": [
+        {"point": "Recharges groundwater", "marks": 1},
+        {"point": "Meets dry-season demand", "marks": 1},
+        {"point": "Improves groundwater quality", "marks": 1},
+        {"point": "Reduces urban runoff and flooding", "marks": 1},
+        {"point": "Low cost and community managed", "marks": 1}
+      ],
+      "bloom": "analyzing"
+    },
+    "CASE": {
+      "type": "CASE",
+      "question": "Read the following passage and answer the questions that follow.\nEach year many young men leave villages in Bihar for work in Delhi and Punjab, because farms are small and local jobs are scarce. Much of what they earn is sent home and is spent on food, schooling and repaying loans. The women left behind take on more responsibility for farming and household decisions.",
+      "answer": "",
+      "parts": [
+        {"text": "Identify one push factor mentioned in the passage.", "marks": 1, "answer": "Small farms or a lack of local jobs."},
+        {"text": "What are remittances?", "marks": 1, "answer": "Money that migrants send back to their home region."},
+        {"text": "State one social effect of this migration on the source region.", "marks": 1, "answer": "Women take on greater responsibility in farming and household decisions."}
+      ],
+      "bloom": "understanding"
+    }
+  },
+  "english": {
+    "MCQ": {
+      "type": "MCQ",
+      "question": "M. Hamel's regret on the day of his last lesson mainly points to",
+      "options": [
+        "the habit of always putting off learning French",
+        "the strictness of the new German teacher",
+        "the poor condition of the village school",
+        "the students' fear of the village blacksmith"
+      ],
+      "answer": "A",
+      "explanation": "He blames parents, pupils and himself for always delaying the study of French.",
+      "bloom": "analyzing"
+    },
+    "SA_2": {
+      "type": "SA_2",
+      "question": "Why was Franz afraid of going to school on the morning of the last lesson? Answer in about 40 words.",
+      "answer": "Franz was late and had not learnt his participles, on which M. Hamel had promised to question the class. He feared a scolding, and was so tempted to stay out in the open that he nearly missed school.",
+      "marking_points": [
+        {"point": "He was late", "marks": 1},
+        {"point": "He had not prepared the participles and feared a scolding", "marks": 1}
+      ],
+      "bloom": "understanding"
+    },
+    "SA_4": {
+      "type": "SA_4",
+      "question": "You are Riya Nair, Secretary of the Eco Club of Lake View School, Kochi. Draft a notice in about 50 words inviting students to a tree-plantation drive. Include the necessary details.",
+      "answer": "LAKE VIEW SCHOOL, KOCHI. NOTICE. 5 November. Tree-Plantation Drive. The Eco Club is organising a tree-plantation drive on 15 November at 8 a.m. on the school grounds. Saplings will be provided. Interested students may register with the undersigned by 10 November. Riya Nair, Secretary, Eco Club.",
+      "marking_points": [
+        {"point": "Correct notice format", "marks": 1},
+        {"point": "Complete content: what, when, where, how to register", "marks": 2},
+        {"point": "Accuracy and appropriate expression", "marks": 1}
+      ],
+      "bloom": "creating"
+    },
+    "LA_5": {
+      "type": "LA_5",
+      "question": "How did the Champaran episode change the way the peasants saw themselves? Answer in 120-150 words.",
+      "answer": "Before Gandhi came, the sharecroppers of Champaran lived in fear of the British landlords and accepted their demands. Gandhi showed them that their grievances could be answered through patient evidence and firm, peaceful refusal. When thousands gathered at the courthouse in Motihari, they found strength in numbers. Accepting a 25 per cent refund mattered less for the money than for what it proved: the landlords could be made to yield. The peasants learned courage, and within a few years the planters had left. Gandhi's insistence that they free themselves from fear was the real gain, and it remained with them.",
+      "marking_points": [
+        {"point": "Earlier fear of the landlords", "marks": 1},
+        {"point": "Gandhi's peaceful, evidence-based method", "marks": 1},
+        {"point": "Strength shown at Motihari", "marks": 1},
+        {"point": "Meaning of the refund: landlords could yield", "marks": 1},
+        {"point": "Lasting courage and freedom from fear", "marks": 1}
+      ],
+      "bloom": "evaluating"
+    },
+    "CASE": {
+      "type": "CASE",
+      "question": "Read the following passage and answer the questions that follow.\nOn the roofs of crowded cities, a quiet change is taking root. Residents who once saw only water tanks now grow spinach and marigolds in discarded containers. These gardens cool the buildings below, but neighbours speak more often of something else: the strangers they now greet by name.",
+      "answer": "",
+      "parts": [
+        {"text": "Complete the sentence: The rooftops were earlier used mainly for ________.", "marks": 1, "answer": "water tanks"},
+        {"text": "The phrase 'taking root' here suggests that the change is", "marks": 1, "options": ["sudden and short-lived", "slowly becoming established", "forced by law", "limited to farmers"], "answer": "B"},
+        {"text": "Name one practical benefit of the gardens.", "marks": 1, "answer": "They cool the buildings below."},
+        {"text": "What do the discarded containers show about the residents?", "marks": 1, "answer": "They are resourceful and reuse what is thrown away."},
+        {"text": "What benefit do the neighbours value most?", "marks": 1, "answer": "New friendships and a sense of community."},
+        {"text": "Which word best describes the writer's tone?", "marks": 1, "options": ["bitter", "hopeful", "alarmed", "indifferent"], "answer": "B"}
+      ],
+      "bloom": "analyzing"
+    }
+  },
+  "general": {
+    "MCQ": {
+      "type": "MCQ",
+      "question": "A wet cloth dries faster on a windy day than on a still day because wind",
+      "options": [
+        "removes humid air from around the cloth",
+        "raises the boiling point of water",
+        "lowers the temperature of the cloth",
+        "adds water vapour to the air"
+      ],
+      "answer": "A",
+      "explanation": "Moving air carries vapour away, so evaporation continues faster.",
+      "bloom": "understanding"
+    },
+    "AR": {
+      "type": "AR",
+      "question": "Assertion (A): Sweating helps to cool the body.\nReason (R): Evaporation of water absorbs heat from the surface it leaves.",
+      "answer": "A",
+      "explanation": "Evaporating sweat absorbs heat from the skin, which is why R explains A.",
+      "bloom": "understanding"
+    },
+    "VSA": {
+      "type": "VSA",
+      "question": "Name the process by which water vapour changes into liquid water.",
+      "answer": "Condensation.",
+      "marking_points": [{"point": "Condensation", "marks": 1}],
+      "bloom": "remembering"
+    },
+    "SA_2": {
+      "type": "SA_2",
+      "question": "Give two reasons why overusing groundwater is harmful.",
+      "answer": "It lowers the water table, so wells run dry. In coastal areas, it can also let seawater enter the aquifer, making the water salty.",
+      "marking_points": [
+        {"point": "Water table falls", "marks": 1},
+        {"point": "Saltwater intrusion or another valid harm", "marks": 1}
+      ],
+      "bloom": "understanding"
+    },
+    "SA_3": {
+      "type": "SA_3",
+      "question": "Explain how forests help to reduce floods.",
+      "answer": "Tree canopies intercept rain and slow its fall. Roots and leaf litter help water soak into the soil rather than run off. Slower runoff reaches rivers gradually, so peak flow is lower.",
+      "marking_points": [
+        {"point": "Canopy intercepts rain", "marks": 1},
+        {"point": "Roots and litter increase infiltration", "marks": 1},
+        {"point": "Slower runoff lowers peak river flow", "marks": 1}
+      ],
+      "bloom": "understanding"
+    },
+    "SA_4": {
+      "type": "SA_4",
+      "question": "Describe four ways in which a school can reduce its water use.",
+      "answer": "It can fix leaking taps and pipes, install low-flow taps, harvest rainwater from its roofs for gardens and toilets, and teach students to use water carefully through regular campaigns.",
+      "marking_points": [
+        {"point": "Fixing leaks", "marks": 1},
+        {"point": "Low-flow fittings", "marks": 1},
+        {"point": "Rainwater harvesting", "marks": 1},
+        {"point": "Awareness campaigns", "marks": 1}
+      ],
+      "bloom": "applying"
+    },
+    "LA_5": {
+      "type": "LA_5",
+      "question": "Describe the water cycle and explain why it matters for life on Earth.",
+      "answer": "Heat from the Sun evaporates water from oceans and land, and plants release more by transpiration. The vapour rises, cools and condenses into clouds, and falls as precipitation. Water then flows over land or soaks into the ground and returns to the sea. The cycle matters because it renews fresh water, moves heat around the planet and supports all ecosystems.",
+      "marking_points": [
+        {"point": "Evaporation and transpiration", "marks": 1},
+        {"point": "Condensation", "marks": 1},
+        {"point": "Precipitation", "marks": 1},
+        {"point": "Runoff and infiltration", "marks": 1},
+        {"point": "Importance for life", "marks": 1}
+      ],
+      "bloom": "understanding"
+    },
+    "LA_6": {
+      "type": "LA_6",
+      "question": "Discuss three effects of deforestation on the environment.",
+      "answer": "Removing trees exposes soil to rain, so fertile topsoil is washed away and rivers fill with silt. Less rain soaks in, so floods grow worse and groundwater recharge falls. Burning and clearing forests also releases stored carbon dioxide and destroys habitats, which adds to climate change and biodiversity loss.",
+      "marking_points": [
+        {"point": "Soil erosion and siltation", "marks": 2},
+        {"point": "Floods and reduced recharge", "marks": 2},
+        {"point": "Carbon release and habitat loss", "marks": 2}
+      ],
+      "bloom": "analyzing"
+    },
+    "LA_8": {
+      "type": "LA_8",
+      "question": "Examine the causes and consequences of rapid urbanisation in India.",
+      "answer": "Cities attract people with jobs, education and services, while farm incomes and shrinking landholdings push them from villages. Growth has built economic hubs and raised incomes. It has also strained housing, water and transport, and has spread informal settlements. [A real answer continues in this way until it reaches the stated word range.]",
+      "marking_points": [
+        {"point": "Pull factors", "marks": 2},
+        {"point": "Push factors", "marks": 2},
+        {"point": "Positive consequences", "marks": 2},
+        {"point": "Negative consequences", "marks": 2}
+      ],
+      "bloom": "evaluating"
+    },
+    "CASE": {
+      "type": "CASE",
+      "question": "A village pond had dried up after years of neglect. Residents cleared the silt, planted trees around the banks and directed rainwater from nearby roofs into it. Within two monsoons the pond held water all year, and nearby wells had risen by several metres.",
+      "answer": "",
+      "parts": [
+        {"text": "Why did the villagers clear the silt?", "marks": 1, "answer": "To increase the depth and water-holding capacity of the pond."},
+        {"text": "Why did the wells rise?", "marks": 1, "answer": "Water from the pond seeped down and recharged the groundwater."},
+        {"text": "Explain why this approach can last longer than a government tanker supply.", "marks": 2, "answer": "It restores a local water source that is renewed every monsoon and maintained by the community itself."}
+      ],
+      "bloom": "analyzing"
+    }
+  }
+}

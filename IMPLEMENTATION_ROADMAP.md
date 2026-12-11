@@ -2,11 +2,12 @@
 
 ## Purpose
 
-This document converts the CBSE Question Generation handbook into an implementable, backend-first delivery plan. The initial scope deliberately excludes a frontend. Each milestone produces a technical artifact or a working backend capability that can be tested through command-line tools, automated tests, or API clients such as Postman.
+This document converts the CBSE Question Generation handbook into an implementable, backend-first delivery plan. Each milestone produces a technical artifact or a working capability that can be tested through command-line tools, automated tests, or API clients such as Postman. A Streamlit workspace now sits on top of the API; see the README.
 
 ## Status convention
 
 - **Completed:** implemented in the attached repository and covered by source-level checks or tests.
+- **Partial:** the listed "Implemented" items work; the listed "Not yet" items do not.
 - **Planned:** not implemented yet.
 - **Future:** depends on earlier milestones and should not be started before them.
 
@@ -120,8 +121,9 @@ Prepare the relational persistence layer required for controlled question-bank d
 
 ### Initial database conventions
 
-- PostgreSQL is the source of truth for workflow state and metadata.
-- UUIDs are used for public identifiers.
+- MySQL 8 is the source of truth for workflow state and metadata. (Changed from PostgreSQL on 9 November 2026, by the project owner's decision. SQLite remains usable for tests and quick local trials.)
+- Each table's key is a whole number counting up from 1, named after the table (`subject_id`, `chapter_id`, `topic_id`, `source_id`, `generation_run_id`, `question_id`). Name columns say what they name (`subject_name`, `chapter_name`, `topic_name`). (Changed from UUIDs on 9 November 2026.)
+- The database is passive: the API checks its structure at startup but never changes it. Structure changes are made deliberately with Alembic, after a backup.
 - Records use `created_at` and `updated_at` timestamps.
 - Destructive changes are performed through versioned migrations, never direct production edits.
 - Files and assets are referenced by immutable identifiers and hashes rather than local paths.
@@ -137,6 +139,8 @@ Prepare the relational persistence layer required for controlled question-bank d
 ## Pathway 4 — Curriculum, taxonomy, and source registry
 
 **Status:** Completed
+
+**Reworked 2026-11-05:** the hierarchy is now Subject → Chapter → Topic, added in advance under Academic. A source PDF is attached to one subject and chapter, and a chapter can have several sources. Topics are chosen at generation time, because one PDF covers many topics. The `boards`, `classes`, `books` and `source_versions` tables below are not implemented; class is a field on the subject.
 
 ### Objective
 
@@ -189,7 +193,11 @@ GET    /api/v1/topics
 
 ## Pathway 5 — Question-domain schema and versioning
 
-**Status:** Planned
+**Status:** Partial
+
+**Implemented:** one `questions` table for every response format, with answer, marking points, marks, difficulty, chapter, topic and source references. Formats are `MCQ`, `VSA`, `SA_2`, `SA_3`, `LA_5`, plus `AR`, `SA_4`, `LA_6`, `LA_8` and `CASE` from the 2026-27 CBSE sample papers. Case-based sub-questions are held as JSON on the question rather than in `case_groups` tables.
+
+**Not yet:** `question_revisions` (an edit overwrites the question), source page references per question, content hashes, review and publication status.
 
 ### Objective
 
@@ -231,7 +239,11 @@ case_group_children
 
 ## Pathway 6 — Controlled draft-generation run
 
-**Status:** Planned
+**Status:** Partial
+
+**Implemented:** `generation_runs` records each run's chapter, topic, source, request, status, tokens and cost. Generated questions are linked to their run, topic and source. A failed run records its error and changes no existing question. Runs use `PLANNED`, `GENERATING`, `GENERATED` and `FAILED`.
+
+**Not yet:** `generation_profiles`, stored prompt versions and input/output hashes, the separate `POST /generation-runs/:id/execute` step.
 
 ### Objective
 
@@ -276,7 +288,11 @@ GET  /api/v1/generation-runs/:id
 
 ## Pathway 7 — Structural quality control
 
-**Status:** Planned
+**Status:** Partial
+
+**Implemented:** the validation rules below run on every generated item before it can be saved. An independent model check of each answer also runs, which goes beyond structural checks. Rejected items and reasons are returned with the run.
+
+**Not yet:** `qc_runs`, `qc_findings` and `qc_evidence` tables, so these results are not stored as an audit record.
 
 ### Objective
 
@@ -400,14 +416,8 @@ Generated, structurally validated, teacher-reviewed, SME-accepted, published, an
 
 ## Next implementation target
 
-The recommended next implementation is **Pathway 4**, followed by **Pathway 5**. This provides real domain functionality without requiring a frontend or AI generation.
-
-### Next deliverable statement
-
-> Implement the curriculum and source registry API with PostgreSQL migrations. The backend must support creation and retrieval of sources, chapters, and topics, and must preserve source SHA-256 metadata and chapter/topic mappings.
+The recommended next implementation is **Pathway 8**, teacher review and revision control, together with the remaining part of Pathway 5 (`question_revisions`). Generated questions are currently reviewed once, before saving, and later edits overwrite them. A named review step and revision history are what would make the bank safe to publish from.
 
 ## Current implementation statement
 
-Use this statement only while the first three pathways remain the confirmed scope:
-
-> The CBSE Question Bank platform has completed its initial Python backend foundation. The FastAPI runtime, environment configuration, SQLAlchemy persistence layer, Alembic migrations, PostgreSQL-ready deployment configuration, and curriculum/source registry APIs have been implemented. Question generation, quality control, teacher review, and release management are planned as subsequent implementation milestones.
+> The CBSE Question Bank platform has a FastAPI backend and a Streamlit workspace. Subjects, chapters and topics are managed under Academic. Source PDFs are attached to a subject and chapter. Questions of every CBSE response format are generated at low cost from the text of the selected topic, checked locally and by an independent model pass, reviewed, and saved to a searchable bank. Teacher review, revision history, publishing and school delivery remain later milestones.

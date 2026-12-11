@@ -1,0 +1,16 @@
+services:
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_DATABASE: qbank
+      MYSQL_USER: qbank_app
+      MYSQL_PASSWORD: change-me-before-shared-use
+      MYSQL_ROOT_PASSWORD: change-me-too
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_0900_ai_ci"]
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+volumes:
+  mysql_data:

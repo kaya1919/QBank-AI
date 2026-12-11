@@ -15,4 +15,21 @@ dist/
 build/
 .idea/
 .vscode/
+question_banks_cbse/pdfs/*.pdf
 
+# Local safety copies and derived caches
+backups/
+backend/question_banks_cbse/cache/
+backend/question_banks_cbse/pdfs/*.pdf
+.pytest_runtime_tmp/
+
+# Generated at runtime: figure crops from textbook pages, run logs, scratch files
+backend/question_banks_cbse/images/
+backend/question_banks_cbse/logs/
+tmp/
+
+# Personal work reports and local tool settings
+reports/*.docx
+reports/*.pdf
+reports/*.json
+.claude/

@@ -11,26 +11,34 @@ requires-python = ">=3.12"
 dependencies = [
   "alembic>=1.14,<2",
   "fastapi>=0.115,<1",
-  "psycopg[binary]>=3.2,<4",
+  "httpx>=0.28,<1",
+  "cryptography>=43",
+  "pymysql>=1.1,<2",
   "pydantic-settings>=2.7,<3",
+  "pymupdf>=1.24,<2",
+  "python-multipart>=0.0.20,<1",
   "sqlalchemy>=2.0,<3",
   "uvicorn[standard]>=0.34,<1",
 ]
 
 [project.optional-dependencies]
+frontend = [
+  "requests>=2.32,<3",
+  "streamlit>=1.41,<2",
+  "openpyxl>=3.1,<4",
+]
 dev = [
-  "httpx>=0.28,<1",
   "pytest>=8.3,<9",
   "pytest-cov>=6,<7",
   "ruff>=0.9,<1",
 ]
 
 [tool.setuptools.packages.find]
-include = ["app*"]
+include = ["backend*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-addopts = "-q"
+addopts = "-q --basetemp=.pytest_runtime_tmp"
 
 [tool.ruff]
 line-length = 100
@@ -38,4 +46,3 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
-
